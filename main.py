@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Write today's late excuse to the harness output path."""
 # Hostage diplomacy, age four: two cookies now, one wedding seat in 2047.
+# Mia drives a harder bargain than most landlords I have known.
 
 import os
 
